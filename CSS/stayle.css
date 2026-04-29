@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+/*this is my header section*/
+header{
+    display: flex;
+ justify-content: space-between;
+ align-items: center;
+ width: 90%;
+ position:absolute;
+ top: 4%;
+ padding: 10px;
+}
+
+header div ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    flex-wrap: nowrap;
+}
+
+header div ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+
+}
+/*this the end of header section*/
+
+/*this is my hero section*/
+.hero{
+    display: flex;
+    width: 100;
+    height: 100vh;
+    background-image: url('../images/appleComputer.jpg');
+    background-position : center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+.hero h1{
+    font-size: 45px;
+   
+}
+/* this is the end of hero section */
+
+/* this is my about section */
+.about{
+    width: 100%;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.about p{
+    margin-bottom: 30px;
+}
+
+/*This is my about cards container */
+.about-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+/* This is my about card */
+.card{
+    width: 210px;
+    padding: 18px;
+    border-radius: 10px;
+}
+/* This is the end of my about card */
+
+/* This is my services section */
+.services{
+    width: 100%;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.services-content{
+    text-align: center;
+    max-width: 400px;
+}
+
+.services-content img{
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.services-content h2{
+    margin-bottom: 10px;
+}
+
+.services-content p{
+    margin-bottom: 15px;
+}
+
+.services-content button{
+    padding: 10px 20px;
+    border: none;
+    background: orange;
+    color: white;
+    cursor: pointer;
+}
+/* this is the end of my services section */
+
+/* this is my blog section */
+.about-blog{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.blog{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+/* this is the end of my blog section */
+
+/* this is my input section */
+.input-section{
+    width: 100%;
+    padding: 20px 15px;
+    text-align: center;
+    background: orange;
+}
+.input-section h2{
+    color: white;
+    margin-bottom: 20px;
+}
+.input-section input{
+    padding: 10px;
+    width: 250px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.input-section button{
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: white;
+    color:gray;
+    cursor: pointer;
+}
+
+/* this is my footer section */
+footer{
+    width: 100%;
+    background: grey;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+/* container */
+.footer-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+/* logo */
+.footer-logo{
+    width: 80px;
+    height: auto;
+    margin-bottom: 16px;
+}
+
+/* text */
+.footer-text{
+    font-size: 14px;
+    max-width: 500px;
+}
+
+/* divider line */
+.hr{
+    width: 100%;
+    height: 1px;
+    background: rgba(18, 16, 16, 0.5);
+    margin: 10px 0;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    justify-content: center;
+}
+.hr{
+    width: 50%;
+    height: 3px;
+    background:white;
+    margin: 10px 0;
+}
+.footer-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
